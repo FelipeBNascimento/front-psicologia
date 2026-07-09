@@ -1,0 +1,507 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root{
+
+    --fonte-principal : "Playfair Display", serif;
+    --fonte-titulo : "Montserrat", sans-serif;
+    --fonte-subtitulo : "Open Sans", sans-serif;
+
+    --cor-texto : #FFF9D2;
+    --cor-fundo : #FFEBCC;
+    --cor-hover: #8CC0EB;
+    --cor-teste: #BFDDF0;
+
+
+
+}
+
+
+/* Esse comando serve para ter uma leve animação quando fazer a rolagem do mouse*/
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    background-color: var(--cor-fundo);
+    box-sizing: border-box;
+}
+
+.cabecalho {
+    padding: 2% 0% 2% 0%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    
+    right: 1.5rem;
+    width: 100%;
+    background-color: var(--cor-fundo);
+   
+}
+
+.cabecalho__menu {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 35%;
+    font-family: var(--fonte-principal);
+    font-size: 1.25rem;
+  
+}
+
+.cabecalho__menu__links {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    text-decoration: none;
+
+
+}
+
+@media screen and (max-width: 600px) { 
+    
+
+   
+    
+    .cabecalho__menu {
+
+    font-family: var(--fonte-principal);
+    font-size: 1rem;
+    padding: 0% 0% 0% 3%;
+    
+    }
+
+    .nome{
+
+       font-family: var(--fonte-principal);
+       white-space: nowrap;
+
+    }
+
+    .cabecalho__menu__links {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-decoration: none;
+    width: 100%;
+    padding: 0% 3% 0% 0%;
+
+
+}
+
+
+    
+}
+
+
+
+a{
+    text-decoration: none;
+}
+
+a:hover{
+
+    background-color: var(--cor-hover);
+}
+
+button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-family: var(--fonte-principal);
+    font-size: 1rem;
+}
+
+.inicio {
+
+    display: flex;
+    align-items: center;
+    background-color: var(--cor-teste);
+    height: 100vh;
+
+}
+
+.inicio__imagem__principal {
+
+    width: 50%;
+    height: 100%;
+}
+
+.inicio__conteudo {
+
+    padding: 1rem;
+
+}
+
+.inicio__conteudo__titulo {
+    font-family:var(--fonte-titulo);
+    font-weight: 600;
+    font-size: 3rem;
+    padding: 1rem;
+}
+
+.inicio__conteudo__subtitulo {
+    font-family: var(--fonte-subtitulo);
+    font-size: 1.9rem;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.inicio__conteudo__link {
+
+    background-color: var(--cor-fundo);
+    text-decoration: none;
+    font-size: 16px;
+    padding: 16px;
+    border-radius:16px;
+    margin-left: 25%;
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .inicio__imagem__principal {
+
+        display: none;
+    }
+
+    .inicio__conteudo{
+
+        margin: 25% 2% 5% 2%;
+    }
+
+    .terapia__imagem{
+
+        display: none;
+    }
+
+    .sobre_mim__imagem{
+
+        display: none;
+    }
+
+    .duvidas__imagem{
+
+        display: none;
+    }
+
+    .contato__imagem{
+        display: none;
+    }
+
+    .sobre_mim{
+        padding: 5%;
+    }
+
+    .contato__comunicacao__formulario__input, label, button{
+
+        margin: 0% 0% 0% 13%;
+    }
+
+
+
+
+    
+}
+
+
+
+
+.terapia {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+
+
+}
+
+.terapia__conteudo {
+
+    margin-left: 3%;
+
+}
+
+.terapia__conteudo__paragrafo {
+
+    padding: 2%;
+    font-family: var(--fonte-subtitulo);
+    font-size: 1.25rem;
+
+
+}
+
+.terapia__conteudo__titulo{
+
+    font-family:var(--fonte-titulo);
+    font-weight: 600;
+    font-size: 3rem;
+    padding: 1rem;
+
+}
+
+.terapia__imagem {
+
+    height: 100%;
+    width: 50%;
+}
+
+.sobre_mim {
+
+    background-color: var(--cor-teste);
+    height: 100vh;
+    display: flex; 
+    align-items: center;
+    gap: 15px;
+
+}
+
+.sobre_mim__imagem{
+    height: 100%;
+    width: 50%;
+    object-fit: cover;
+}
+
+.sobre_mim__conteudo{
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    
+}
+
+.sobre_mim__conteudo__titulo{
+    font-family: var(--fonte-titulo);
+    font-size: 2rem;
+    color: black;
+    font-weight: 500;
+
+}
+
+.sobre_mim__conteudo__subtitulo{
+    font-family: var(--fonte-subtitulo);
+    font-size: 1.2rem;
+    font-weight: 200;
+}
+
+.sobre_mim__conteudo__paragrafo{
+
+    font-size: 1.5rem;
+    text-align: center;
+
+
+   
+}
+
+.sobre_mim__conteudo__link{
+
+     background-color: var(--cor-fundo);
+    text-decoration: none;
+    font-size: 16px;
+    padding: 16px;
+    border-radius:16px;
+  
+}
+
+
+.duvidas{
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    height: 100vh;
+
+    
+}
+
+.duvidas__conteudo{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 0% 5% 0% 8%;
+    margin-top: 2%;
+    
+}
+
+.duvidas__conteudo__titulo{
+    font-family: var(--fonte-titulo);
+    font-weight: 400;
+    font-size: 1.5rem;
+}
+
+.duvidas__conteudo__pergunta{
+
+    font-family: var(--fonte-principal);
+    font-size: 1.2rem;
+
+}
+
+.duvidas__conteudo__respostas{
+
+    font-size: 1rem;
+    margin-left: 2%;
+
+}
+
+.duvidas__imagem{
+
+
+     height: 100%;
+    width: 50%;
+    object-fit: cover;
+
+}
+
+
+.contato{
+
+    display: flex;
+    gap: 15px;
+    background-color: var(--cor-teste);
+    align-items: center;
+   
+}
+
+.contato__imagem{
+
+    width: 50%; 
+    
+}
+
+.contato__comunicacao{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10x;
+    width: 100%;
+    
+}
+
+.contato__comunicacao__titulo{
+    font-family: var(--fonte-subtitulo);
+    text-align: center;
+    color: black;
+    font-weight: 500;
+    padding-bottom: 2%;
+    margin-top: 5%;
+}
+
+.contato__comunicacao__links{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 1%;
+    width: 40%;
+
+}
+
+.contato__imagens-redes-sociais{
+    width: 10%;
+    mix-blend-mode: multiply;
+
+}
+
+.contato__comunicacao__conversa{
+
+    background-color: var(--cor-fundo);
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 10px;
+    border-radius:16px;
+    margin-bottom: 2%;
+
+}
+
+.contato__comunicaco__subtitulo{
+
+    font-family: var(--fonte-titulo);
+    font-weight: 500;
+    font-size: 2rem;
+    margin-bottom: 2%;
+
+}
+
+.contato__comunicaco__paragrafo{
+    font-family: var(--fonte-subtitulo);
+    font-size: 0.7rem;
+
+
+}
+
+.contato__comunicacao__formulario{
+
+    margin-top: 5%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: center;
+    gap: 5px;
+    width: 100%;
+   
+    
+
+}
+
+.contato__comunicacao__formulario__input{
+
+    text-decoration: none;
+    padding: 1.5%;
+    width: 70%;
+}
+
+.contato__comunicacao__formulario__botao{
+
+    align-items: center;
+    background-color:aqua;
+    border: solid black ;
+    border-radius: 4px;
+    padding: 1.5%;
+    width: 70%;
+    margin-bottom: 5%;
+
+
+}
+
+.whatsapp-flutuante {
+    position: fixed;
+    bottom: 20px; /* Distância do fundo da tela */
+    right: 20px;  /* Distância do canto direito da tela */
+    width: 60px;  /* Largura do botão */
+    height: 60px; /* Altura do botão */
+    background-color: #c2e6cf; /* Verde oficial do WhatsApp */
+    border-radius: 50%; /* Deixa o botão redondo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2); /* Sombra para dar efeito 3D */
+    z-index: 1000; /* Garante que ele vai ficar por cima de qualquer outro elemento */
+    transition: transform 0.3s ease; /* Efeito suave ao passar o mouse */
+}
+
+.whatsapp-flutuante img {
+    width: 35px; /* Tamanho do ícone dentro do círculo */
+    height: 35px;
+    object-fit: contain;
+    /* Caso a imagem tenha fundo branco, você pode usar a linha abaixo para limpar, 
+       mas como você usou mix-blend-mode no outro, avalie se precisa aqui */
+}
+
+/* Efeito de aumentar levemente quando o usuário passar o mouse */
+.whatsapp-flutuante:hover {
+    transform: scale(1.1);
+    background-color: #20ba5a; /* Tom de verde ligeiramente mais escuro no hover */
+}
+
+
+
+
+footer{
+
+    background-color: #8CC0EB;
+    padding: 2%;
+}
+
