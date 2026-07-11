@@ -6,10 +6,10 @@
     --fonte-titulo : "Montserrat", sans-serif;
     --fonte-subtitulo : "Open Sans", sans-serif;
 
-    --cor-texto : #FFF9D2;
-    --cor-fundo : #FFEBCC;
-    --cor-hover: #8CC0EB;
-    --cor-teste: #BFDDF0;
+    --cor-texto : #0e405a;
+    --cor-fundo : #f0d8ca;
+    --cor-hover: #c67058;
+    --cor-teste: #c8a996;
 
 
 
@@ -66,9 +66,12 @@ body {
     
     .cabecalho__menu {
 
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
     font-family: var(--fonte-principal);
     font-size: 1rem;
-    padding: 0% 0% 0% 3%;
+    padding: 3% 0% 0% 3%;
     
     }
 
@@ -76,15 +79,18 @@ body {
 
        font-family: var(--fonte-principal);
        white-space: nowrap;
+       
+
 
     }
 
     .cabecalho__menu__links {
     display: flex;
-    justify-content: space-around;
-    flex-wrap: wrap;
-    text-decoration: none;
+    flex-direction: row;
     width: 100%;
+    gap: 5px;
+    text-decoration: none;
+   
     padding: 0% 3% 0% 0%;
 
 
@@ -161,6 +167,8 @@ button {
 
 @media screen and (max-width: 600px) {
 
+
+  
     .inicio__imagem__principal {
 
         display: none;
@@ -168,11 +176,16 @@ button {
 
     .inicio__conteudo{
 
-        margin: 25% 2% 5% 2%;
+        margin: 35% 2% 5% 2%;
+    }
+
+    .inicio__conteudo__link{
+        display: none;
     }
 
     .terapia__imagem{
 
+     
         display: none;
     }
 
